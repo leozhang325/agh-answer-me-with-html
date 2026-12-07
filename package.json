@@ -1,0 +1,44 @@
+{
+  "name": "@leozhang325/answer-me-with-html",
+  "version": "0.6.4",
+  "description": "Answer hard questions with a one-page HTML: the model writes a short Markdown draft; the bundled CLI handles templates, SVG auto-layout and an STE controlled-writing check.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "author": {
+    "name": "QingYunA"
+  },
+  "homepage": "https://github.com/QingYunA/answer-me-with-html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QingYunA/answer-me-with-html.git"
+  },
+  "keywords": [
+    "llm",
+    "agent",
+    "skill",
+    "html",
+    "explainer",
+    "diagram",
+    "ste100"
+  ],
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
